@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City General Hospital | Professional Care</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">City<span>Care</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Compassionate Care for a Better Life</h1>
+                <p>Your health is our priority. Experience world-class medical facilities with expert doctors right in your neighborhood.</p>
+                <a href="#appointment" class="cta-btn">Book an Appointment</a>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <h2 class="section-title">Our Services</h2>
+            <div class="service-container">
+                <div class="service-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive heart care including diagnostics and surgical interventions.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-microscope"></i>
+                    <h3>Diagnostics</h3>
+                    <p>Advanced laboratory services with fast and accurate results.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-baby"></i>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized medical care for infants, children, and adolescents.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="appointment" class="appointment">
+            <div class="form-wrapper">
+                <h2>Schedule Your Visit</h2>
+                <form action="#">
+                    <div class="input-group">
+                        <input type="text" placeholder="Full Name" required aria-label="Full Name">
+                        <input type="email" placeholder="Email Address" required aria-label="Email Address">
+                    </div>
+                    <div class="input-group">
+                        <input type="date" required aria-label="Appointment Date">
+                        <select aria-label="Select Department">
+                            <option value="">Select Department</option>
+                            <option value="cardiology">Cardiology</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="general">General Checkup</option>
+                        </select>
+                    </div>
+                    <textarea placeholder="Tell us about your concern" rows="5"></textarea>
+                    <button type="submit" class="submit-btn">Confirm Appointment</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>CityCare Hospital</h3>
+                <p>123 Medical Drive, Health City, ST 54321</p>
+                <p>Phone: (555) 012-3456</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 CityCare Hospital. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
